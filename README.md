@@ -1,15 +1,16 @@
+ <div align="center">
 
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Kirtan Patel — AI and ML student, software developer" width="100%" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Kirtan Patel Profile Banner"/>
 
-  <br />
+<br/>
 
-  <a href="https://github.com/KirtanpatelCs">
-    <img src="https://img.shields.io/badge/GitHub-Profile-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
-  </a>
+<a href="https://github.com/KirtanpatelCs">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+<a href="https://www.linkedin.com/in/kirtan-bambharoliya-00746a431/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+</a>
+
 </div>
 
 ---
@@ -24,30 +25,27 @@ interests:
   - Software Engineering
   - Artificial Intelligence
   - Machine Learning
+  - Data Structures & Algorithms
   - Problem Solving
   - Building Practical Projects
-mantra: Think. Build. Ship.
+mindset: Think. Build. Innovate.
 ```
 
-## `02 / TECH STACK`
+## `02 / TECHNOLOGY MATRIX`
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+**PROGRAMMING LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c&theme=dark"/>
 
-<br /><br />
+**WEB DEVELOPMENT**
 
-### WEB DEVELOPMENT
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" />
+**AI / ML & TOOLS**
 
-<br /><br />
-
-### TOOLS & TECHNOLOGIES
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,tensorflow,pytorch&theme=dark" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,git,github,vscode,mysql&theme=dark"/>
 
 </div>
 
@@ -62,46 +60,44 @@ mantra: Think. Build. Ship.
 
 <div align="center">
 
-### `DEVELOPER DASHBOARD`
-
 <a href="https://github.com/KirtanpatelCs?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 <a href="https://github.com/KirtanpatelCs?tab=overview">
-  <img src="https://img.shields.io/badge/VIEW-PROFILE-0B1120?style=for-the-badge&logo=github&logoColor=818CF8" />
+<img src="https://img.shields.io/badge/VIEW-PROFILE-0B1120?style=for-the-badge&logo=github&logoColor=818CF8"/>
 </a>
 
-<br /><br />
+<br/><br/>
 
-**[ SYSTEM STATUS ]**
-
-`LEARNING` &nbsp; `BUILDING` &nbsp; `CONTRIBUTING`
-
-<br />
-
-*Explore my GitHub profile to see my repositories, projects and contribution history.*
+`LEARNING` &nbsp; `BUILDING` &nbsp; `INNOVATING`
 
 </div>
 
-## `05 / CONNECT`
+## `05 / CONNECT WITH ME`
 
 <div align="center">
 
 <a href="https://github.com/KirtanpatelCs">
-  <img src="https://img.shields.io/badge/GITHUB-KirtanpatelCs-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/GITHUB-KIRTANPATELCS-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/kirtan-bambharoliya-00746a431/">
+<img src="https://img.shields.io/badge/LINKEDIN-KIRTAN%20BAMBHAROLIYA-0B1120?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
 
-<br /><br />
+<br/><br/>
 
 <code>/* THINK DEEP. BUILD USEFUL THINGS. KEEP EVOLVING. */</code>
 
-<br /><br />
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=KirtanpatelCs&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=KirtanpatelCs&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+**ENGINEER THE FUTURE. ONE LINE AT A TIME.**
 
 </div>

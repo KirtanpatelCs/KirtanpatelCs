@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Kirtan Patel — AI/ML Student & Software Developer" width="100%" />
+<!-- Live Futuristic Animated Header Banner -->
+<img src="https://vercel.app" width="100%" alt="Kirtan Patel — AI/ML Student & Software Developer" />
+
+<!-- Live Typing Status Line -->
+<img src="https://demolab.com" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -116,5 +120,10 @@ class Developer:
   <img src="https://img.shields.io/badge/Email-Say_Hello-050816?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=0B1120" alt="Email" />
 </a>
 -->
+
+<br/><br/>
+
+<!-- Live Futuristic Animated Footer -->
+<img src="https://vercel.app" width="100%" />
 
 </div>

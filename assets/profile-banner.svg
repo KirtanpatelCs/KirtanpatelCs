@@ -1,1 +1,208 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="100%" fill="none">
+  <defs>
+    <!-- Deep Space Obsidian Gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#07131A"/>
+    </linearGradient>
+
+    <!-- Card Border Gradient -->
+    <linearGradient id="frame-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#BAE6FD"/>
+      <stop offset="82%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <!-- Vertical Accent Bar -->
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <!-- Aurora Mesh Glows -->
+    <radialGradient id="aurora-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora-mint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Sheen Beam -->
+    <linearGradient id="sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Floor Grid Fade -->
+    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Blueprint Dot Grid -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#334155" opacity="0.5"/>
+    </pattern>
+
+    <clipPath id="clip">
+      <rect x="2" y="2" width="956" height="316" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pulseOrb {
+      0%, 100% { opacity: 0.75; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.9; }
+      75%, 100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-500px); }
+      100% { transform: translateX(1200px); }
+    }
+    @keyframes signalFlow {
+      to { stroke-dashoffset: -48; }
+    }
+    .orbit-cw { animation: spinSlow 28s linear infinite; transform-origin: 780px 170px; }
+    .orbit-ccw { animation: spinRev 20s linear infinite; transform-origin: 780px 170px; }
+    .orb-1 { animation: pulseOrb 7s ease-in-out infinite; transform-origin: 180px 90px; }
+    .orb-2 { animation: pulseOrb 8s ease-in-out infinite 1.5s; transform-origin: 780px 170px; }
+    .status-ping { animation: ping 2.2s cubic-bezier(0, 0, 0.2, 1) infinite; transform-origin: 766px 26px; }
+    .sheen { animation: sheenMove 8s ease-in-out infinite; }
+    .trace { stroke-dasharray: 5 7; animation: signalFlow 3.5s linear infinite; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <!-- Clipped Interior -->
+  <g clip-path="url(#clip)">
+    <rect x="2" y="2" width="956" height="316" rx="20" fill="url(#bg)"/>
+    <rect x="2" y="2" width="956" height="316" rx="20" fill="url(#dots)"/>
+
+    <!-- Aurora Glows -->
+    <circle class="orb-1" cx="170" cy="80" r="240" fill="url(#aurora-cyan)"/>
+    <circle cx="480" cy="30" r="200" fill="url(#aurora-violet)"/>
+    <circle class="orb-2" cx="780" cy="175" r="230" fill="url(#aurora-mint)"/>
+
+    <!-- Perspective Cyber Floor Grid (bottom right / center) -->
+    <g opacity="0.55">
+      <line x1="0" y1="265" x2="960" y2="265" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="0" y1="286" x2="960" y2="286" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="0" y1="308" x2="960" y2="308" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="180" y1="250" x2="40" y2="320" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="330" y1="250" x2="260" y2="320" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="480" y1="250" x2="480" y2="320" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="630" y1="250" x2="700" y2="320" stroke="url(#grid-fade)" stroke-width="1"/>
+      <line x1="780" y1="250" x2="920" y2="320" stroke="url(#grid-fade)" stroke-width="1"/>
+    </g>
+
+    <!-- Diagonal Ambient Sheen -->
+    <rect class="sheen" x="0" y="-40" width="220" height="420" transform="skewX(-22)" fill="url(#sheen-grad)"/>
+
+    <!-- Top Window Bar -->
+    <rect x="2" y="2" width="956" height="48" fill="#0A101D" fill-opacity="0.82"/>
+    <line x1="2" y1="50" x2="958" y2="50" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Window Controls -->
+    <circle cx="30" cy="26" r="5.5" fill="#F43F5E" fill-opacity="0.85"/>
+    <circle cx="49" cy="26" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="68" cy="26" r="5.5" fill="#10B981" fill-opacity="0.85"/>
+
+    <!-- Center Terminal Path Pill -->
+    <rect x="335" y="13" width="290" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="480" y="30" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="500" class="mono">~/kirtanpatelcs/profile.sys</text>
+
+    <!-- Right Live Telemetry Pill -->
+    <rect x="748" y="13" width="186" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle class="status-ping" cx="766" cy="26" r="4" fill="#34D399"/>
+    <circle cx="766" cy="26" r="3.5" fill="#34D399"/>
+    <text x="779" y="30" fill="#E2E8F0" font-size="10.5" font-weight="600" letter-spacing="0.8" class="mono">ONLINE · BLR, IN</text>
+
+    <!-- AI/ML Orbital Core Visual (Right Side) -->
+    <g>
+      <!-- Outer Rotating Rings -->
+      <circle class="orbit-cw" cx="780" cy="170" r="96" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="8 10"/>
+      <circle class="orbit-ccw" cx="780" cy="170" r="74" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="16 8 4 8"/>
+      <circle cx="780" cy="170" r="52" stroke="#818CF8" stroke-opacity="0.25" stroke-width="1"/>
+
+      <!-- Circuit / Neural Traces -->
+      <path d="M 650 170 L 706 170" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2" class="trace"/>
+      <path d="M 780 74 L 780 118" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.2" class="trace"/>
+      <path d="M 832 170 L 892 170" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.2" class="trace"/>
+      <path d="M 780 222 L 780 268" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2" class="trace"/>
+
+      <!-- Hexagon Core -->
+      <polygon points="780,136 810,153 810,187 780,204 750,187 750,153" fill="#0B1324" fill-opacity="0.95" stroke="url(#accent-bar)" stroke-width="2"/>
+      <polygon points="780,148 799,159 799,181 780,192 761,181 761,159" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="780" y="174" text-anchor="middle" fill="#E0F2FE" font-size="13" font-weight="700" letter-spacing="1" class="mono">&lt;/&gt;</text>
+
+      <!-- Satellite Nodes -->
+      <circle cx="706" cy="170" r="4.5" fill="#0B1120" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="854" cy="170" r="4.5" fill="#0B1120" stroke="#818CF8" stroke-width="2"/>
+      <circle cx="780" cy="96" r="4.5" fill="#0B1120" stroke="#34D399" stroke-width="2"/>
+      <circle cx="780" cy="244" r="4.5" fill="#0B1120" stroke="#38BDF8" stroke-width="2"/>
+      <circle cx="832" cy="118" r="3.5" fill="#34D399" fill-opacity="0.85"/>
+      <circle cx="728" cy="222" r="3.5" fill="#818CF8" fill-opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="2" y="2" width="956" height="316" rx="20" stroke="url(#frame-grad)" stroke-width="1.6"/>
+
+  <!-- Left Vertical Glowing Accent Bar -->
+  <rect x="34" y="76" width="4.5" height="120" rx="2.25" fill="url(#accent-bar)"/>
+
+  <!-- Hero Content -->
+  <text x="54" y="94" fill="#38BDF8" font-size="12" font-weight="700" letter-spacing="2.4" class="mono">// AI &amp; ML STUDENT  ·  SOFTWARE DEVELOPER</text>
+
+  <text x="52" y="152" fill="url(#name-grad)" font-size="56" font-weight="800" letter-spacing="3" class="sans">KIRTAN PATEL</text>
+
+  <text x="54" y="188" fill="#94A3B8" font-size="15.5" font-weight="400" class="sans">Turning curiosity into intelligent code, clean interfaces &amp; scalable logic.</text>
+
+  <!-- Bottom Bento Info Cards -->
+  <g transform="translate(34, 224)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="236" height="62" rx="12" fill="#0B1221" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.1"/>
+    <text x="16" y="22" fill="#64748B" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">INSTITUTE</text>
+    <text x="16" y="44" fill="#F1F5F9" font-size="13" font-weight="600" class="sans">Bosscoder School of Tech</text>
+
+    <!-- Card 2 -->
+    <rect x="250" y="0" width="188" height="62" rx="12" fill="#0B1221" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.1"/>
+    <text x="266" y="22" fill="#64748B" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">CORE STACK</text>
+    <text x="266" y="44" fill="#7DD3FC" font-size="13" font-weight="600" class="mono">Python · Java · JS</text>
+
+    <!-- Card 3 -->
+    <rect x="452" y="0" width="184" height="62" rx="12" fill="#0B1221" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.1"/>
+    <text x="468" y="22" fill="#64748B" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">MANTRA</text>
+    <text x="468" y="44" fill="#34D399" font-size="13" font-weight="600" class="mono">Think · Build · Ship</text>
+  </g>
+</svg>

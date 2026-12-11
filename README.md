@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:102A43,100:00D9FF&height=220&section=header&text=KITU%20PATEL&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20WITH%20CODE&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:102A43,100:00D9FF&height=220&section=header&text=KIRTAN%20PATEL&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20WITH%20CODE&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
 
 ### `AI/ML STUDENT` · `DEVELOPER` · `TECH ENTHUSIAST`
 
@@ -18,7 +18,7 @@
 class Developer:
 
     def __init__(self):
-        self.name = "Kirtan Patel"
+        self.name = "KIRTAN PATEL"
         self.education = "AI/ML Student"
         self.institute = "Bosscoder School of Technology"
         self.location = "Bangalore, India"

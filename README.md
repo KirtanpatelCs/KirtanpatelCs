@@ -1,109 +1,104 @@
+
+ <!-- FUTURISTIC GITHUB PROFILE README -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:062B13,100:00FF41&height=200&section=header&text=KIRTAN%20PATEL&fontSize=55&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=14&descColor=FFFFFF&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:25105C,100:00D9FF&text=KIRTAN%20PATEL&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20DEVELOPER&descAlignY=65&descSize=16&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+developer+profile...;%3E+Access+granted+%3A+Kirtan+Patel;%3E+Think.+Code.+Debug.+Repeat.;%3E+Welcome+to+my+digital+world."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+the+Future+with+Code;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality;Think.+Build.+Innovate.+Repeat." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/IDENTITY-DEVELOPER-00FF41?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/MODE-LEARNING-00FF41?style=for-the-badge&labelColor=000000"/>
+[![GitHub](https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF)](https://github.com/KirtanpatelCs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00D9FF)](YOUR_LINKEDIN_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-050816?style=for-the-badge&logo=vercel&logoColor=00D9FF)](YOUR_PORTFOLIO_URL)
 
 </div>
 
 ---
 
-## `root@kirtan:~$ whoami`
+## `> WHO_AM_I`
 
-```bash
-┌──[ KIRTAN PATEL ]
-│
-├── Role      : Software Developer / AI-ML Student
-├── Education : Bosscoder School of Technology
-├── Location  : Bangalore, India
-├── Interest  : Artificial Intelligence
-├── Focus     : Software Engineering
-│
-└── Mission   : Build. Innovate. Repeat.
+```yaml
+name: Kirtan Patel
+role: Aspiring Software Engineer
+field: Artificial Intelligence & Machine Learning
+education: AIML Student
+interests:
+  - Software Development
+  - Artificial Intelligence
+  - Machine Learning
+  - Problem Solving
+  - Building Innovative Projects
+
+mindset: "Learn. Build. Improve. Repeat."
+mission: "Creating technology that makes a difference."
 ```
 
-## `root@kirtan:~$ cat about.txt`
-
-- 👨‍💻 Passionate about programming and technology.
-- 🤖 Exploring Artificial Intelligence & Machine Learning.
-- ⚡ Improving problem-solving and DSA skills.
-- 💻 Building projects and learning software development.
-- 🎯 Working towards becoming a skilled Software Engineer.
-
----
-
-## `root@kirtan:~$ ls tech_stack/`
+## `> TECH_STACK`
 
 <div align="center">
 
-### [ PROGRAMMING ]
+### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c&theme=dark" />
 
-### [ WEB DEVELOPMENT ]
+### WEB DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" />
 
-### [ DEVELOPER TOOLS ]
+### AI / ML & TOOLS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,git,github,vscode,mysql&theme=dark" />
 
 </div>
 
----
-
-## `root@kirtan:~$ ./github_stats.sh`
+## `> GITHUB_STATISTICS`
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=KirtanpatelCs&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=KirtanpatelCs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=9D50FF&text_color=FFFFFF&rank_icon=github" />
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=KirtanpatelCs&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KirtanpatelCs&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF" />
 
 <br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KirtanpatelCs&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=KirtanpatelCs&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=9D50FF&currStreakLabel=00D9FF" />
 
 </div>
 
----
-
-## `root@kirtan:~$ git log --activity`
+## `> CONTRIBUTION_GRAPH`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KirtanpatelCs&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true&custom_title=CODING%20ACTIVITY"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KirtanpatelCs&bg_color=050816&color=00D9FF&line=9D50FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
----
+## `> CURRENT_FOCUS`
 
-## `root@kirtan:~$ connect --with-me`
+- Developing programming and problem-solving skills.
+- Exploring AI and Machine Learning.
+- Learning modern software development.
+- Building practical projects.
+- Improving through continuous learning.
+
+## `> DEVELOPER_MINDSET`
 
 <div align="center">
 
-<a href="https://github.com/KirtanpatelCs">
-<img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+### "Code is not just instructions. It's a way to build the future."
 
-<!-- Add your LinkedIn profile URL here -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:9D50FF&height=3&section=footer" width="100%"/>
+
+<img src="https://komarev.com/ghpvc/?username=KirtanpatelCs&style=for-the-badge&color=6C38FF&label=PROFILE+VISITORS" />
+
+<br/><br/>
+
+**DESIGNED WITH PASSION | BUILT WITH CODE**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:25105C,100:00D9FF&height=120&section=footer"/>
 
 </div>
 
----
-
-<div align="center">
-
-```text
-01001000 01000001 01000011 01001011
-```
-
-### `> THINK LIKE A HACKER. BUILD LIKE AN ENGINEER.`
-
-**[
+<!-- END OF README -->

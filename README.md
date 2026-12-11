@@ -1,3 +1,36 @@
+<!-- ===================== BANNER ===================== -->
+<p align="center">
+  <img src="./banner.svg" alt="Kirtan Patel – AI & ML Student · Software Developer" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Turning+curiosity+into+intelligent+code;AI+%26+ML+Student+%7C+Software+Developer;Think+%C2%B7+Build+%C2%B7+Ship" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KirtanpatelCs&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/KirtanpatelCs?style=for-the-badge&logo=github&color=34D399&labelColor=0B1120" alt="Followers" />
+</p>
+
+---
+
+## 👋 About Me
+
+- 🎓 Learning at **Bosscoder School of Tech**
+- 🤖 Studying **AI & Machine Learning** and building as a **Software Developer**
+- 💻 Core stack: **Python · Java · JavaScript**
+- 📍 Based in India
+- 🚀 Mantra: **Think · Build · Ship**
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F
+
 <div align="center">
 
 <img src="./assets/hero.svg" alt="Kirtan Patel — AI/ML Student & Software Developer" width="100%" />

@@ -18,7 +18,7 @@
 class Developer:
 
     def __init__(self):
-        self.name = "Kitu Patel"
+        self.name = "Kirtan Patel"
         self.education = "AI/ML Student"
         self.institute = "Bosscoder School of Technology"
         self.location = "Bangalore, India"

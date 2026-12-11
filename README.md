@@ -1,129 +1,64 @@
 <div align="center">
-
-<!-- Live Futuristic Animated Header Banner -->
-<img src="https://vercel.app" width="100%" alt="Kirtan Patel — AI/ML Student & Software Developer" />
-
-<!-- Live Typing Status Line -->
-<img src="https://demolab.com" alt="Typing SVG" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-050816?style=for-the-badge&logo=probot&logoColor=00F5D4&labelColor=0B1120" alt="System Online" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML%20%26%20SWE-050816?style=for-the-badge&logo=openai&logoColor=38BDF8&labelColor=0B1120" alt="Focus" />
-<img src="https://img.shields.io/badge/LOCATION-BANGALORE%2C%20IN-050816?style=for-the-badge&logo=googlemaps&logoColor=818CF8&labelColor=0B1120" alt="Location" />
-
+  <img src="./assets/profile-banner.svg" alt="Kirtan Patel — AI and ML student, software developer" width="100%" />
+  <br />
+  <p>
+    <a href="https://github.com/KirtanpatelCs"><img src="https://img.shields.io/badge/GitHub-Profile-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+    <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  </p>
 </div>
 
 ---
 
-## `01` · System Profile
+## `01 / PROFILE.SYS`
 
-<table>
-<tr>
-<td width="54%" valign="top">
-
-```python
-class Developer:
-    def __init__(self) -> None:
-        self.name      = "Kirtan Patel"
-        self.handle    = "@KirtanpatelCs"
-        self.role      = "AI/ML Student & Software Developer"
-        self.institute = "Bosscoder School of Technology"
-        self.location  = "Bangalore, India"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Software Engineering",
-            "Problem Solving & DSA",
-        ]
-
-    def mission(self) -> str:
-        return "Build technology that makes a difference."
+```yaml
+name: Kirtan Patel
+role: AI & ML Student | Aspiring Software Engineer
+institute: Bosscoder School of Technology
+interests:
+  - Software Engineering
+  - Artificial Intelligence
+  - Machine Learning
+  - Problem Solving
+  - Building Practical Projects
+mantra: Think. Build. Ship.
 ```
 
-</td>
-<td width="46%" valign="top">
-
-### ⚡ Active Directives
-
-- 🎓 **Studying** AI & Machine Learning at *Bosscoder School of Technology*
-- 🧠 **Exploring** intelligent systems, algorithms, and software architecture
-- 💻 **Building** hands-on web & programming projects
-- ⚡ **Practicing** Data Structures & Algorithms consistently
-- 🚀 **Goal** — High-impact Software & AI Engineer
-
-</td>
-</tr>
-</table>
-
----
-
-## `02` · Tech Arsenal
+## `02 / TECH STACK`
 
 <div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-**`LANGUAGES`**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" alt="Python, Java, JavaScript" />
-
-<br/><sub>`Python` · `Java` · `JavaScript`</sub>
-
-</td>
-<td align="center" width="33%">
-
-**`WEB DEVELOPMENT`**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML5, CSS3" />
-
-<br/><sub>`HTML5` · `CSS3`</sub>
-
-</td>
-<td align="center" width="33%">
-
-**`TOOLS & WORKFLOW`**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
-
-<br/><sub>`Git` · `GitHub` · `VS Code`</sub>
-
-</td>
-</tr>
-</table>
-
+  <h3>LANGUAGES</h3>
+  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c&theme=dark" alt="Python, Java, JavaScript, C++ and C" />
+  <br /><br />
+  <h3>WEB DEVELOPMENT</h3>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" alt="HTML, CSS, React and Node.js" />
+  <br /><br />
+  <h3>TOOLS & TECHNOLOGIES</h3>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,tensorflow,pytorch&theme=dark" alt="Git, GitHub, VS Code, MySQL, TensorFlow and PyTorch" />
 </div>
 
----
+## `03 / CURRENT OBJECTIVES`
 
-## `03` · Connect
+- Strengthening data structures, algorithms and problem-solving.
+- Learning and experimenting with AI and machine learning.
+- Building useful projects and improving software development skills.
+- Practising clean, readable and maintainable code.
+
+## `04 / GITHUB ANALYTICS`
 
 <div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KirtanpatelCs&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KirtanpatelCs&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" alt="Top languages" />
+</div>
 
-<a href="https://github.com/KirtanpatelCs">
-  <img src="https://img.shields.io/badge/GitHub-KirtanpatelCs-050816?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0B1120" alt="GitHub" />
-</a>
+## `05 / CONNECT`
 
-<!-- Replace and uncomment when ready:
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-050816?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0B1120" alt="LinkedIn" />
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-050816?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=0B1120" alt="Email" />
-</a>
--->
+- GitHub: [@KirtanpatelCs](https://github.com/KirtanpatelCs)
+- LinkedIn: [Add your LinkedIn profile](YOUR_LINKEDIN_URL)
 
-<br/><br/>
-
-<!-- Live Futuristic Animated Footer -->
-<img src="https://vercel.app" width="100%" />
-
+<div align="center">
+  <br />
+  <code>/* THINK DEEP. BUILD USEFUL THINGS. KEEP EVOLVING. */</code>
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=KirtanpatelCs&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
 </div>

@@ -1,104 +1,57 @@
+ <div align="center">
 
- <!-- FUTURISTIC GITHUB PROFILE README -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&text=KIRTAN%20PATEL&fontSize=65&fontColor=00F5FF&stroke=8A2BE2&strokeWidth=2&animation=twinkling&desc=THE%20FUTURE%20IS%20BUILT%20WITH%20CODE&descSize=16&descAlignY=68&color=0:020617,50:111827,100:240046"/>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:25105C,100:00D9FF&text=KIRTAN%20PATEL&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20AI%2FML%20DEVELOPER&descAlignY=65&descSize=16&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+the+Future+with+Code;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality;Think.+Build.+Innovate.+Repeat." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=17&pause=1000&color=00F5FF&center=true&vCenter=true&width=750&lines=%3E+SOFTWARE+ENGINEER+IN+PROGRESS; %3E+ARTIFICIAL+INTELLIGENCE+%26+MACHINE+LEARNING; %3E+BUILDING+THE+NEXT+GENERATION+OF+TECH; %3E+WELCOME+TO+MY+DIGITAL+UNIVERSE" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00D9FF)](https://github.com/KirtanpatelCs)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=00D9FF)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-050816?style=for-the-badge&logo=vercel&logoColor=00D9FF)](YOUR_PORTFOLIO_URL)
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F5FF?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/IDENTITY-DEVELOPER-8A2BE2?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/MODE-INNOVATION-FF00FF?style=for-the-badge&labelColor=020617"/>
 
 </div>
 
 ---
 
-## `> WHO_AM_I`
+## `01 // INITIALIZING DEVELOPER PROFILE`
 
-```yaml
-name: Kirtan Patel
-role: Aspiring Software Engineer
-field: Artificial Intelligence & Machine Learning
-education: AIML Student
-interests:
-  - Software Development
-  - Artificial Intelligence
-  - Machine Learning
-  - Problem Solving
-  - Building Innovative Projects
+```bash
+┌──[ KIRTAN@DEV-CORE ]
+└─$ whoami
 
-mindset: "Learn. Build. Improve. Repeat."
-mission: "Creating technology that makes a difference."
+> Name       : Kirtan Patel
+> Identity   : Aspiring Software Engineer
+> Domain     : AI / Machine Learning
+> Status     : Learning & Building
+> Objective  : Engineer the Future
+> Philosophy : Think Beyond Limits.
 ```
 
-## `> TECH_STACK`
+## `02 // TECHNOLOGY MATRIX`
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+**[ PROGRAMMING CORE ]**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c&theme=dark" />
-
-### WEB DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" />
-
-### AI / ML & TOOLS
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,git,github,vscode,mysql&theme=dark" />
-
-</div>
-
-## `> GITHUB_STATISTICS`
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KirtanpatelCs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=9D50FF&text_color=FFFFFF&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KirtanpatelCs&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF" />
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=KirtanpatelCs&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=9D50FF&currStreakLabel=00D9FF" />
-
-</div>
-
-## `> CONTRIBUTION_GRAPH`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KirtanpatelCs&bg_color=050816&color=00D9FF&line=9D50FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
-## `> CURRENT_FOCUS`
-
-- Developing programming and problem-solving skills.
-- Exploring AI and Machine Learning.
-- Learning modern software development.
-- Building practical projects.
-- Improving through continuous learning.
-
-## `> DEVELOPER_MINDSET`
-
-<div align="center">
-
-### "Code is not just instructions. It's a way to build the future."
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:9D50FF&height=3&section=footer" width="100%"/>
-
-<img src="https://komarev.com/ghpvc/?username=KirtanpatelCs&style=for-the-badge&color=6C38FF&label=PROFILE+VISITORS" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js&theme=dark"/>
 
 <br/><br/>
 
-**DESIGNED WITH PASSION | BUILT WITH CODE**
+**[ FRONTEND / BACKEND ]**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:25105C,100:00D9FF&height=120&section=footer"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,mysql&theme=dark"/>
+
+<br/><br/>
+
+**[ AI / ML / DEVELOPER TOOLS ]**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,git,github,vscode&theme=dark"/>
 
 </div>
 
-<!-- END OF README -->
+## `03 // GITHUB COMMAND CENTER`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KirtanpatelCs&show_icons=true&hide_border=true&bg_color=020617&title_color=00F5FF&icon_color=8A2BE2&text_color=CBD5

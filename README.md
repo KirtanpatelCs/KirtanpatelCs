@@ -1,102 +1,98 @@
-<!-- ✦ PREMIUM GITHUB PROFILE README ✦ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:102A43,100:00D9FF&height=220&section=header&text=KIRTAN%20PATEL&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20WITH%20CODE&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:062B13,100:00FF41&height=200&section=header&text=KIRTAN%20PATEL&fontSize=55&fontColor=00FF41&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=14&descColor=FFFFFF&descAlignY=60"/>
 
-### `AI/ML STUDENT` · `DEVELOPER` · `TECH ENTHUSIAST`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+developer+profile...;%3E+Access+granted+%3A+Kirtan+Patel;%3E+Think.+Code.+Debug.+Repeat.;%3E+Welcome+to+my+digital+world."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Turning+Ideas+Into+Code;Building.+Experimenting.+Growing." />
+<br/>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/IDENTITY-DEVELOPER-00FF41?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/MODE-LEARNING-00FF41?style=for-the-badge&labelColor=000000"/>
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+## `root@kirtan:~$ whoami`
 
-```python
-class Developer:
-
-    def __init__(self):
-        self.name = "KIRTAN PATEL"
-        self.education = "AI/ML Student"
-        self.institute = "Bosscoder School of Technology"
-        self.location = "Bangalore, India"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Software Development",
-            "Problem Solving"
-        ]
-
-    def ambition(self):
-        return "Build technology that makes a difference."
-
-me = Developer()
+```bash
+┌──[ KIRTAN PATEL ]
+│
+├── Role      : Software Developer / AI-ML Student
+├── Education : Bosscoder School of Technology
+├── Location  : Bangalore, India
+├── Interest  : Artificial Intelligence
+├── Focus     : Software Engineering
+│
+└── Mission   : Build. Innovate. Repeat.
 ```
 
-- 🎓 Studying Artificial Intelligence & Machine Learning.
-- 🧠 Exploring intelligent systems and modern technologies.
-- 💻 Learning by building real-world projects.
-- 🚀 Focused on continuous growth and improvement.
+## `root@kirtan:~$ cat about.txt`
+
+- 👨‍💻 Passionate about programming and technology.
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- ⚡ Improving problem-solving and DSA skills.
+- 💻 Building projects and learning software development.
+- 🎯 Working towards becoming a skilled Software Engineer.
 
 ---
 
-## ◈ TECH ARSENAL
+## `root@kirtan:~$ ls tech_stack/`
 
 <div align="center">
 
-**Languages**
+### [ PROGRAMMING ]
 
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
 
-**Web Development**
+### [ WEB DEVELOPMENT ]
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
 
-**Tools & Platforms**
+### [ DEVELOPER TOOLS ]
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
 ---
 
-## ◈ GITHUB ANALYTICS
+## `root@kirtan:~$ ./github_stats.sh`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=KirtanpatelCs&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=KirtanpatelCs&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41"/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+<br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KirtanpatelCs&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF"/>
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION GRAPH
+## `root@kirtan:~$ git log --activity`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KirtanpatelCs&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true&custom_title=CODING%20ACTIVITY"/>
 
 </div>
 
 ---
 
-## ◈ CONNECT WITH ME
+## `root@kirtan:~$ connect --with-me`
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/KirtanpatelCs">
+<img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
-</a>
+<!-- Add your LinkedIn profile URL here -->
 
 </div>
 
@@ -104,10 +100,10 @@ me = Developer()
 
 <div align="center">
 
-### `THINK. CODE. INNOVATE.`
+```text
+01001000 01000001 01000011 01001011
+```
 
-*“Every expert was once a beginner who refused to give up.”*
+### `> THINK LIKE A HACKER. BUILD LIKE AN ENGINEER.`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:09090F&height=120&section=footer" width="100%" />
-
-</div>
+**[
